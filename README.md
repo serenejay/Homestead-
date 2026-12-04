@@ -2,9 +2,9 @@
 
 **A cosy, hand-painted farming game for Android — built at home in Northern Ireland by a dad of three, with Grok Bot as his dev team.**
 
-[![The farm in spring: a mossy cottage, chickens, a black cat, and the farmer at the door](screenshots/01_farm_day.png)](https://github.com/serenejay/homestead/releases/download/v0.10.36/homestead-0.10.36.apk)
+[![The farm in spring: a mossy cottage, chickens, a black cat, and the farmer at the door](screenshots/01_farm_day.png)](https://github.com/serenejay/Homestead-/releases/download/v0.10.36/homestead-0.10.36.apk)
 
-[**Download the free test APK (v0.10.36)**](https://github.com/serenejay/homestead/releases/download/v0.10.36/homestead-0.10.36.apk) · [Follow @SerenejayX on X](https://x.com/SerenejayX)
+[**Download the free test APK (v0.10.36)**](https://github.com/serenejay/Homestead-/releases/download/v0.10.36/homestead-0.10.36.apk) · [Follow @SerenejayX on X](https://x.com/SerenejayX)
 
 ---
 
@@ -70,7 +70,7 @@ You can read a player-facing update in [Elliott's changelog post on X](https://x
 
 ## 📦 Download the test build
 
-**[Download homestead-0.10.36.apk](https://github.com/serenejay/homestead/releases/download/v0.10.36/homestead-0.10.36.apk)**
+**[Download homestead-0.10.36.apk](https://github.com/serenejay/Homestead-/releases/download/v0.10.36/homestead-0.10.36.apk)**
 
 It is a free, early Android test build — not a Play Store listing yet.
 
