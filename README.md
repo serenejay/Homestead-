@@ -1,5 +1,7 @@
 # Homestead
 
+[![Homestead on Day 8 of spring: rain over the cottage, greenhouse, crop rows, sunflowers, animals and pond](screenshots/00_farm_rain_hero.jpg)](https://github.com/serenejay/Homestead-/releases/download/v0.10.36/homestead-0.10.36.apk)
+
 **A cosy, hand-painted farming game for Android — built at home in Northern Ireland by a dad of three, with Grok Bot as his dev team.**
 
 [![The farm in spring: a mossy cottage, chickens, a black cat, and the farmer at the door](screenshots/01_farm_day.png)](https://github.com/serenejay/Homestead-/releases/download/v0.10.36/homestead-0.10.36.apk)
