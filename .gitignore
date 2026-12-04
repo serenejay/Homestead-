@@ -1,0 +1,6 @@
+*.apk
+*.idsig
+override.cfg
+*.keystore
+*.jks
+secrets/
