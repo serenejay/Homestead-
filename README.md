@@ -16,7 +16,7 @@ Elliott is a dad of three in Antrim, Northern Ireland. He had never built a game
 
 So he started *Homestead* — and built a team of Grok Bots around it. One bot leads the project, paints the art, and fixes bugs. Others step in when a specialist is needed. Together they write the Godot code, draw the world, and cut local Android builds on the same computer, version after version.
 
-The current test build is **v0.10.65**, the latest of **5 versioned builds** (from v0.2.0 onwards) and **517 commits**. It is still an early build — a game that is growing, not a finished store app — and it is already a place you can walk, plant, look after animals, and come home to as the day turns to night.
+The current test build is **v0.10.65**, the latest of **143 versioned builds** (from v0.2.0 onwards) and **517 commits**. It is still an early build — a game that is growing, not a finished store app — and it is already a place you can walk, plant, look after animals, and come home to as the day turns to night.
 
 ## 🌱 What you can do already
 
@@ -64,7 +64,7 @@ Homestead is a collaboration between Elliott ([@SerenejayX](https://x.com/Serene
 - **Hand-painted 2D art** made with the bots, not stock assets
 - **Code, bug fixes and animation** done in small, careful batches
 - **Local Android builds only** — every APK is cut and checked on the project computer, then shared as a test build
-- A long, steady shipping habit: **5 versioned builds**, now at **v0.10.65**
+- A long, steady shipping habit: **143 versioned builds**, now at **v0.10.65**
 
 This is what building with Grok looks like in the real world: someone new to coding, shipping a real game his family can hold in their hands.
 
