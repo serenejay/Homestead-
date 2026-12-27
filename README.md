@@ -1,12 +1,12 @@
 # Homestead
 
-[![Homestead on Day 8 of spring: rain over the cottage, greenhouse, crop rows, sunflowers, animals and pond](screenshots/00_farm_rain_hero.jpg)](https://github.com/serenejay/Homestead-/releases/download/v0.10.79/homestead-0.10.79.apk)
+[![Homestead on Day 8 of spring: rain over the cottage, greenhouse, crop rows, sunflowers, animals and pond](screenshots/00_farm_rain_hero.jpg)](https://github.com/serenejay/Homestead-/releases/download/v0.10.80/homestead-0.10.80.apk)
 
 **A cosy, hand-painted farming game for Android — built at home in Northern Ireland by a dad of three, with Grok Bot as his dev team.**
 
-[![The farm in spring: a mossy cottage, chickens, a black cat, and the farmer at the door](screenshots/01_farm_day.png)](https://github.com/serenejay/Homestead-/releases/download/v0.10.79/homestead-0.10.79.apk)
+[![The farm in spring: a mossy cottage, chickens, a black cat, and the farmer at the door](screenshots/01_farm_day.png)](https://github.com/serenejay/Homestead-/releases/download/v0.10.80/homestead-0.10.80.apk)
 
-[**Download the free test APK (v0.10.79)**](https://github.com/serenejay/Homestead-/releases/download/v0.10.79/homestead-0.10.79.apk) · [Follow @SerenejayX on X](https://x.com/SerenejayX)
+[**Download the free test APK (v0.10.80)**](https://github.com/serenejay/Homestead-/releases/download/v0.10.80/homestead-0.10.80.apk) · [Follow @SerenejayX on X](https://x.com/SerenejayX)
 
 ---
 
@@ -16,7 +16,7 @@ Elliott is a dad of three in Antrim, Northern Ireland. He had never built a game
 
 So he started *Homestead* — and built a team of Grok Bots around it. One bot leads the project, paints the art, and fixes bugs. Others step in when a specialist is needed. Together they write the Godot code, draw the world, and cut local Android builds on the same computer, version after version.
 
-The current test build is **v0.10.79**, the latest of **156 versioned builds** (from v0.2.0 onwards) and **560 commits**. **New in v0.10.79:** Pip's animation fixes. The stray strip between his legs while walking is gone, he now faces the tree, rock, or animal he is working on, and he has new wind-up, strike, and pour poses with his tools held in his hand and used toward the target. These animations are synced in LAN Co-op.
+The current test build is **v0.10.80**, the latest of **157 versioned builds** (from v0.2.0 onwards) and **564 commits**. **New in v0.10.80:** Pip's walking steps now match how far he moves, so he no longer slides, and he walks at about the player's speed. He shares the same ground layer as the player, so whoever is lower on screen is drawn in front. Pip and the player now collide instead of overlapping, and Pip walks around trees, rocks, and buildings and recovers if he gets stuck. When following, he settles beside the player instead of in front or behind. These fixes work in LAN Co-op too.
 
 It is still an early build — a game that is growing, not a finished store app — and it is already a place you can walk, plant, look after animals, and come home to as the day turns to night.
 
@@ -66,7 +66,7 @@ Homestead is a collaboration between Elliott ([@SerenejayX](https://x.com/Serene
 - **Hand-painted 2D art** made with the bots, not stock assets
 - **Code, bug fixes and animation** done in small, careful batches
 - **Local Android builds only** — every APK is cut and checked on the project computer, then shared as a test build
-- A long, steady shipping habit: **156 versioned builds**, now at **v0.10.79**
+- A long, steady shipping habit: **157 versioned builds**, now at **v0.10.80**
 
 This is what building with Grok looks like in the real world: someone new to coding, shipping a real game his family can hold in their hands.
 
@@ -74,7 +74,7 @@ You can read a player-facing update in [Elliott's changelog post on X](https://x
 
 ## 📦 Download the test build
 
-**[Download homestead-0.10.79.apk](https://github.com/serenejay/Homestead-/releases/download/v0.10.79/homestead-0.10.79.apk)**
+**[Download homestead-0.10.80.apk](https://github.com/serenejay/Homestead-/releases/download/v0.10.80/homestead-0.10.80.apk)**
 
 It is a free, early Android test build — not a Play Store listing yet.
 
